@@ -17,13 +17,10 @@ setup(
     maintainer_email='mariapushkina2005@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
-    extras_require={
-        'test': [
-            'pytest',
-        ],
-    },
+    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'time_printer = super_maria_study_pkg.scripts.time_printer:main',
         ],
     },
 )
